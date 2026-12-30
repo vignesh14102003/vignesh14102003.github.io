@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">VR monogram</title>
+  <defs>
+    <linearGradient id="bg" x1="7" y1="4" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#142B49"/>
+      <stop offset="0.55" stop-color="#101A32"/>
+      <stop offset="1" stop-color="#080F1D"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="8" y1="8" x2="57" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="0.52" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(36 34 -30 32 19 10)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#bg)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="16.25" fill="url(#glow)" stroke="url(#edge)" stroke-opacity=".48" stroke-width="1.5"/>
+  <path d="M14 18.5h36" stroke="#A5F3FC" stroke-opacity=".22" stroke-width="1" stroke-linecap="round"/>
+  <text x="32" y="43.5" fill="#F0F9FF" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="-2.8" text-anchor="middle">VR</text>
+  <path d="M18 49.5h19" stroke="url(#edge)" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="46.5" cy="49.5" r="2" fill="#67E8F9"/>
+  <circle cx="49.5" cy="14.5" r="2" fill="#67E8F9"/>
+</svg>

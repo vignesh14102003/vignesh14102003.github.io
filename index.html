@@ -1,192 +1,391 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vignesh Ramkumar | MSc Data Science @ EURECOM</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vignesh Ramkumar | Data Science &amp; AI Portfolio · MSc at EURECOM</title>
+  <meta name="description" content="Vignesh Ramkumar is an MSc Data Science student at EURECOM, France, and a former Junior Engineer in Cloud Operations at Tata Communications. Projects, experience and skills in data, AI and cloud.">
+  <meta name="author" content="Vignesh Ramkumar">
+  <link rel="canonical" href="https://vignesh14102003.github.io/">
+  <meta name="theme-color" content="#070b16">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vignesh14102003.github.io/">
+  <meta property="og:title" content="Vignesh Ramkumar | Data Science &amp; AI">
+  <meta property="og:description" content="Building intelligent solutions at the intersection of data, AI and cloud.">
+  <meta name="twitter:card" content="summary">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vignesh Ramkumar",
+    "url": "https://vignesh14102003.github.io/",
+    "jobTitle": "MSc Data Science Student",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "EURECOM" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Loyola College, Chennai" },
+    "sameAs": ["https://github.com/vignesh14102003", "https://linkedin.com/in/vigneshr-r"]
+  }
+  </script>
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    // Applied before first paint so the page never flashes the wrong theme.
+    document.documentElement.classList.add('js');
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="logo">&lt;Vignesh RAMKUMAR /&gt;</div>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#patents">Patents</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+  <!-- Icon sprite (inline, so no icon library has to be downloaded) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 16 16"><path fill="currentColor" d="M0 1.15C0 .52.53 0 1.18 0h13.64C15.47 0 16 .52 16 1.15v13.7c0 .63-.53 1.15-1.18 1.15H1.18C.53 16 0 15.48 0 14.85V1.15zM4.94 13.4V6.17H2.54v7.23h2.4zM3.74 5.18c.84 0 1.36-.55 1.36-1.25-.02-.71-.52-1.25-1.34-1.25-.82 0-1.36.54-1.36 1.25 0 .7.52 1.25 1.33 1.25h.01zm4.9 8.22V9.36c0-.22.02-.43.08-.59.17-.43.57-.88 1.23-.88.87 0 1.22.66 1.22 1.64v3.87h2.4V9.25c0-2.22-1.18-3.25-2.76-3.25-1.27 0-1.85.7-2.16 1.19v-1.03H6.25c.03.68 0 7.23 0 7.23h2.39z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0 4-4m-4 4-4-4M5 20h14"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.500 4a8 8 0 1 0 10.500 10.500z"/></symbol>
+  </svg>
+
+  <header class="site-header" id="header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">VR</span><span>Vignesh Ramkumar</span></a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </nav>
+  </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-content">
-            <span class="badge">Master's in Data Science Student @ EURECOM, FRANCE</span>
-            <h1>Hello , I'm <span class="highlight">Vignesh Ramkumar</span> 👋</h1>
-            <p class="subtitle">Ex-CloudOps Engineer at <strong>Tata Communications</strong> | Specializing in Machine Learning, Deep Learning, and Cloud Systems.</p>
-            <div class="cta-buttons">
-                <a href="#projects" class="btn primary-btn">View Projects</a>
-                <a href="https://github.com/vignesh14102003" target="_blank" class="btn secondary-btn"><i class="fab fontawesome-icon fa-github"></i> GitHub</a>
-                <a href="https://linkedin.com/in/vigneshr-r" target="_blank" class="btn secondary-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
-            </div>
+  <main id="main">
+
+    <!-- ================= HOME ================= -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <canvas id="network" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="status"><span class="dot" aria-hidden="true"></span>Seeking Summer 2027 Data Science / ML internships in France &amp; Europe</p>
+          <p class="hero-name">Vignesh Ramkumar <span><i aria-hidden="true">· </i>MSc Data Science, EURECOM</span></p>
+          <h1 id="hero-title">Building Intelligent Solutions at the Intersection of <em>Data, AI and Cloud.</em></h1>
+          <p class="lead">I am a Data Science Master's student at EURECOM, France, with professional experience in Cloud Operations and infrastructure engineering. I enjoy building practical solutions using data, machine learning and cloud technologies.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-ghost" href="assets/Vignesh_Ramkumar_CV.pdf" download data-cv>
+              <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download CV
+            </a>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/vignesh14102003" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+            <a href="https://linkedin.com/in/vigneshr-r" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+          </div>
         </div>
+
+        <figure class="portrait">
+          <!-- Profile photo: assets/profile.jpg (4:5 portrait, 800x1000). The initials show if it fails to load. -->
+          <span class="portrait-fallback" aria-hidden="true">VR</span>
+          <img src="assets/profile.jpg" alt="Vignesh Ramkumar with arms crossed in front of the EURECOM logo" width="800" height="1000" data-photo>
+          <figcaption>Sophia Antipolis, France</figcaption>
+        </figure>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="section">
-        <h2 class="section-title">About Me</h2>
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">About me</p>
+          <h2 id="about-title">From keeping clouds running to learning from data</h2>
+        </header>
         <div class="about-grid">
-            <div class="about-text">
-                <p>I am a Master’s student in <strong>Data Science at EURECOM (Sophia Antipolis, France)</strong> with a strong background in Cloud Operations, AIOps, and Machine Learning.</p>
-                <p>Previously, I worked as a <strong>Junior Engineer in CloudOps at Tata Communications</strong>, where I optimized enterprise cloud infrastructure using AIOps, automated incident workflows, and monitored virtualized systems.</p>
-                <p>I hold a <strong>BCA from Loyola College, Chennai</strong> with a 9.43 CGPA, and I have published an Indian Patent on AI-driven ancient language translation.</p>
-            </div>
-            <div class="quick-facts card">
-                <h3>⚡ Quick Facts</h3>
-                <ul>
-                    <li>🎓 <strong>MSc:</strong> EURECOM, France</li>
-                    <li>🎓 <strong>BCA:</strong> Loyola College (9.43/10 CGPA)</li>
-                    <li>💼 <strong>Previous:</strong> Tata Communications (2 Yrs)</li>
-                    <li>🗣 <strong>Languages:</strong> English (C1), French (A2), Tamil (C2)</li>
-                    <li>📜 <strong>Patent:</strong> Published (IP India)</li>
-                </ul>
-            </div>
+          <div class="prose reveal">
+            <p>I am Vignesh, a Data Science Master's student at EURECOM in Sophia Antipolis, France. My path started with a Bachelor of Computer Applications at Loyola College, Chennai, along with internships in chatbot development and low-code automation.</p>
+            <p>I then joined Tata Communications as a Junior Engineer in CloudOps and VMware administration. Monitoring large virtualised infrastructure showed me how much insight sits in operational data. I applied AIOps and analytics to detect anomalies and automate incident handling, and that is what drew me towards Data Science.</p>
+            <p>At EURECOM I am focusing on data science, machine learning and AI, and on the cloud systems that put them into production. I like projects that go all the way from a model to something people can actually use.</p>
+          </div>
+          <aside class="panel facts reveal" aria-label="Quick facts">
+            <dl>
+              <div><dt>Now</dt><dd>MSc Data Science, EURECOM</dd></div>
+              <div><dt>Before</dt><dd>Junior Engineer, Tata Communications</dd></div>
+              <div><dt>Degree</dt><dd>BCA, Loyola College · 9.43/10</dd></div>
+              <div><dt>Languages</dt><dd>Tamil (C2), English (C1), French (A2)</dd></div>
+              <div><dt>Interests</dt><dd>Data Science, AI, Machine Learning, Deep Learning, NLP, Cloud Computing, Data Analytics, Infrastructure Automation</dd></div>
+            </dl>
+          </aside>
         </div>
+      </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="section">
-        <h2 class="section-title">Work Experience</h2>
-        <div class="timeline">
-            <div class="timeline-item card">
-                <div class="timeline-header">
-                    <h3>Jr Engineer - CloudOps & VMware Admin</h3>
-                    <span class="company">Tata Communications, Chennai</span>
-                    <span class="date">Jun 2024 - Present</span>
-                </div>
-                <ul>
-                    <li>Applied AIOps and data analytics techniques to monitor large-scale virtualized cloud infrastructure, detecting anomalies in CPU, memory, and storage utilization.</li>
-                    <li>Designed automated incident management workflows using AIOps to acknowledge, classify, and resolve infrastructure alerts.</li>
-                    <li>Managed IT service tools including ServiceNow, Zerto, iDRAC, ILO, and Vayu Cloud.</li>
-                </ul>
-            </div>
-
-            <div class="timeline-item card">
-                <div class="timeline-header">
-                    <h3>Technical Intern</h3>
-                    <span class="company">Amyra (MIA Design Studio LLP)</span>
-                    <span class="date">Apr 2024 - May 2024</span>
-                </div>
-                <ul>
-                    <li>Developed ERP modules using Zoho Creator and automated Excel-based workflows using low-code tools.</li>
-                    <li>Created automated data entry pipelines into inventory systems using Zoho Flow.</li>
-                </ul>
-            </div>
-
-            <div class="timeline-item card">
-                <div class="timeline-header">
-                    <h3>Chatbot Developer Intern (Dialogflow)</h3>
-                    <span class="company">Gineesoft Solutions</span>
-                    <span class="date">Dec 2023 - Jan 2024</span>
-                </div>
-                <ul>
-                    <li>Built AI-driven conversational chatbots using Google Dialogflow to handle query resolution and automated customer follow-ups.</li>
-                </ul>
-            </div>
-        </div>
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Experience</p>
+          <h2 id="experience-title">Where I have worked</h2>
+        </header>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <p class="when">June 2024 – July 2026</p>
+            <article class="panel">
+              <h3>Junior Engineer · CloudOps &amp; VMware Administration</h3>
+              <p class="org">Tata Communications, Chennai</p>
+              <ul class="bullets">
+                <li>Applied AIOps and data analytics to monitor large-scale virtualised cloud infrastructure, detecting anomalies in CPU, memory and storage utilisation.</li>
+                <li>Designed automated incident management workflows to acknowledge, classify and resolve infrastructure alerts.</li>
+                <li>Worked with ServiceNow, Zerto, iDRAC, iLO and Vayu Cloud.</li>
+              </ul>
+            </article>
+          </li>
+          <li class="timeline-item reveal">
+            <p class="when">April – May 2024</p>
+            <article class="panel">
+              <h3>Technical Intern · Zoho Creator &amp; Zoho Flow</h3>
+              <p class="org">AMYRA (MIA Design Studio LLP)</p>
+              <ul class="bullets">
+                <li>Developed ERP modules in Zoho Creator and automated Excel-based workflows with low-code tools.</li>
+                <li>Created automated data entry pipelines into inventory systems using Zoho Flow.</li>
+              </ul>
+            </article>
+          </li>
+          <li class="timeline-item reveal">
+            <p class="when">December 2023 – January 2024</p>
+            <article class="panel">
+              <h3>Chatbot Developer Intern</h3>
+              <p class="org">Gineesoft IT Solutions</p>
+              <ul class="bullets">
+                <li>Built conversational chatbots with Google Dialogflow to handle query resolution and automated customer follow-ups.</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-        <h2 class="section-title">Featured Projects</h2>
-        <div class="grid-3">
-            <div class="card project-card">
-                <div class="project-tag">Deep Learning</div>
-                <h3>Advanced Malware Detection</h3>
-                <p>Developed a deep learning model for automatic malware classification and detection to protect system architecture against security threats.</p>
-                <div class="tech-stack">
-                    <span>Python</span><span>TensorFlow</span><span>PyTorch</span>
-                </div>
-            </div>
-
-            <div class="card project-card">
-                <div class="project-tag">AI & Public Policy</div>
-                <h3>SmartPolicing Case System</h3>
-                <p>Engineered an intelligent case management system for law enforcement to track pending cases, flag high-priority issues, and escalate unresolved cases.</p>
-                <div class="tech-stack">
-                    <span>Python</span><span>SQL</span><span>Data Analytics</span>
-                </div>
-            </div>
-
-            <div class="card project-card">
-                <div class="project-tag">Blockchain</div>
-                <h3>Smart Contract Freelance Model</h3>
-                <p>Built a decentralized contract platform on Ethereum using Solidity to enable secure transaction validation between freelancers and clients.</p>
-                <div class="tech-stack">
-                    <span>Solidity</span><span>Blockchain</span><span>Smart Contracts</span>
-                </div>
-            </div>
+    <!-- ================= EDUCATION ================= -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Education</p>
+          <h2 id="education-title">Academic background</h2>
+        </header>
+        <div class="grid grid-2">
+          <article class="panel edu reveal">
+            <p class="when">Current</p>
+            <h3>MSc Data Science</h3>
+            <p class="org">EURECOM, France</p>
+            <p class="muted">Data science, machine learning, AI and cloud computing.</p>
+          </article>
+          <article class="panel edu reveal">
+            <p class="when">Completed</p>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p class="org">Loyola College, Chennai</p>
+            <p class="score"><strong>9.43</strong><span>/ 10 CGPA</span></p>
+          </article>
         </div>
+      </div>
     </section>
 
-    <!-- Publications & Patent Section -->
-    <section id="patents" class="section">
-        <h2 class="section-title">Patent & Research</h2>
-        <div class="card patent-card">
-            <div class="patent-icon"><i class="fas fa-file-signature"></i></div>
-            <div>
-                <h3>Revealing the Past: Translating Ancient Language Inscription into the Present Context</h3>
-                <p><strong>Patent Office:</strong> Intellectual Property India | <strong>App No:</strong> 202341079838</p>
-                <p>Leveraged machine learning algorithms to process, decipher, and translate historical language inscriptions into contemporary language contexts.</p>
+    <!-- ================= PROJECTS ================= -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">Selected work</h2>
+          <p class="muted">Coursework, academic and personal projects. Source links point to public repositories.</p>
+        </header>
+
+        <article class="panel featured reveal">
+          <div class="featured-body">
+            <p class="tag">Generative AI · Cloud · EURECOM course project</p>
+            <h3>EurecomGPT</h3>
+            <p>A retrieval augmented chat application on Google Cloud, built through a phased cloud computing lab. It trains a small byte-level GPT, builds a TF-IDF index with MapReduce and Spark into BigQuery, serves answers through FastAPI on Cloud Run, stores conversations in Firestore, and is provisioned with Terraform and load tested.</p>
+            <ul class="chips">
+              <li>Python</li><li>Google Cloud</li><li>Cloud Run</li><li>BigQuery</li><li>Firestore</li><li>Terraform</li><li>Spark</li><li>FastAPI</li><li>Docker</li><li>RAG</li>
+            </ul>
+            <div class="links">
+              <a href="https://github.com/vignesh14102003/eurecomgpt-lab" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Source code</a>
             </div>
+          </div>
+          <ol class="pipeline" aria-label="Request pipeline">
+            <li><b>Retrieve</b><span>TF-IDF index in BigQuery</span></li>
+            <li><b>Generate</b><span>Custom-trained tiny GPT</span></li>
+            <li><b>Remember</b><span>Sessions in Firestore</span></li>
+            <li><b>Operate</b><span>Terraform on Cloud Run</span></li>
+          </ol>
+        </article>
+
+        <div class="grid grid-3">
+          <article class="panel project reveal">
+            <p class="tag">Robotics</p>
+            <h3>Robot Navigation</h3>
+            <p>Contributed to the robot navigation part of a robotics project.</p>
+            <ul class="chips"><li>Robotics</li><li>Navigation</li></ul>
+          </article>
+
+          <article class="panel project reveal">
+            <p class="tag">Deep Learning</p>
+            <h3>Advanced Malware Detection</h3>
+            <p>A deep learning model for automatic malware classification and detection.</p>
+            <ul class="chips"><li>Python</li><li>TensorFlow</li><li>PyTorch</li></ul>
+          </article>
+
+          <article class="panel project reveal">
+            <p class="tag">Machine Learning &amp; Analytics</p>
+            <h3>ML &amp; Data Analysis Exercises</h3>
+            <p>Hands-on Python work covering data cleaning and transformation, linear and Lasso regression, and K-means clustering.</p>
+            <ul class="chips"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li></ul>
+            <div class="links">
+              <a href="https://github.com/vignesh14102003/project_4" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Source code</a>
+            </div>
+          </article>
+
+          <article class="panel project reveal">
+            <p class="tag">Web &amp; Database</p>
+            <h3>College Complaint Management System</h3>
+            <p>A web system for Loyola College where users register, file complaints and give feedback, with pending complaints ordered by a priority score.</p>
+            <ul class="chips"><li>PHP</li><li>MySQL</li><li>HTML/CSS</li></ul>
+            <div class="links">
+              <a href="https://github.com/vignesh14102003/ccsm" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Source code</a>
+            </div>
+          </article>
+
+          <article class="panel project reveal">
+            <p class="tag">Database &amp; Public Policy</p>
+            <h3>SmartPolicing Case System</h3>
+            <p>A case management system for law enforcement to track pending cases, flag high-priority issues and escalate unresolved ones.</p>
+            <ul class="chips"><li>PHP</li><li>SQL</li><li>Case tracking</li></ul>
+            <div class="links">
+              <a href="https://github.com/vignesh14102003/smartpolicing" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Source code</a>
+            </div>
+          </article>
+
+          <article class="panel project reveal">
+            <p class="tag">Blockchain</p>
+            <h3>Smart Contract Freelance Model</h3>
+            <p>A decentralised contract platform on Ethereum, written in Solidity, for secure transaction validation between freelancers and clients.</p>
+            <ul class="chips"><li>Solidity</li><li>Ethereum</li><li>Smart Contracts</li></ul>
+          </article>
         </div>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section">
-        <h2 class="section-title">Technical Skills</h2>
-        <div class="skills-grid">
-            <div class="skill-category">
-                <h4>Languages & ML</h4>
-                <div class="tags">
-                    <span>Python</span><span>SQL</span><span>Scikit-learn</span><span>TensorFlow</span><span>PyTorch</span><span>Pandas</span><span>NumPy</span>
-                </div>
-            </div>
-            <div class="skill-category">
-                <h4>Cloud & Infrastructure</h4>
-                <div class="tags">
-                    <span>AWS</span><span>GCP</span><span>Azure</span><span>VMware vSphere</span><span>AIOps</span><span>ServiceNow</span>
-                </div>
-            </div>
-            <div class="skill-category">
-                <h4>Data Visualization & Tools</h4>
-                <div class="tags">
-                    <span>Matplotlib</span><span>PowerBI</span><span>Tableau</span><span>VS Code</span><span>Jupyter</span><span>HTML/CSS/JS</span>
-                </div>
-            </div>
+    <!-- ================= SKILLS ================= -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Technical skills</p>
+          <h2 id="skills-title">Tools I work with</h2>
+          <p class="muted">Gathered through professional work, projects and current studies.</p>
+        </header>
+        <div class="grid grid-3">
+          <div class="panel reveal"><h3>Programming &amp; Data</h3>
+            <ul class="chips"><li>Python</li><li>SQL</li><li>Pandas</li><li>NumPy</li></ul></div>
+          <div class="panel reveal"><h3>Machine Learning &amp; AI</h3>
+            <ul class="chips"><li>Scikit-learn</li><li>TensorFlow</li><li>PyTorch</li><li>Machine Learning</li><li>Deep Learning</li></ul></div>
+          <div class="panel reveal"><h3>Cloud &amp; Infrastructure</h3>
+            <ul class="chips"><li>AWS</li><li>GCP</li><li>Azure</li><li>VMware</li><li>vSphere</li><li>ESXi</li><li>vCenter</li><li>AIOps</li><li>ServiceNow</li></ul></div>
+          <div class="panel reveal"><h3>DevOps &amp; Automation</h3>
+            <ul class="chips"><li>Terraform</li><li>Ansible</li><li>Docker</li><li>Git</li><li>Linux</li></ul></div>
+          <div class="panel reveal"><h3>Data &amp; Analytics</h3>
+            <ul class="chips"><li>Data Analysis</li><li>Statistics</li><li>Data Visualisation</li><li>BigQuery</li><li>Matplotlib</li><li>Power BI</li><li>Tableau</li><li>Jupyter</li></ul></div>
+          <div class="panel reveal"><h3>Semantic Web</h3>
+            <ul class="chips"><li>RDF</li><li>OWL</li><li>SPARQL</li><li>Protégé</li></ul></div>
         </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section center-text">
-        <h2 class="section-title">Get In Touch</h2>
-        <p>I am actively seeking 2027 Summer Data Science / ML Internships in France and Europe.</p>
-        <div class="contact-links">
-            <a href="mailto:vigneshr10142003@gmail.com" class="btn primary-btn"><i class="fas fa-envelope"></i> Email Me</a>
-            <a href="https://linkedin.com/in/vigneshr-r" target="_blank" class="btn secondary-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
-            <a href="https://github.com/vignesh14102003" target="_blank" class="btn secondary-btn"><i class="fab fa-github"></i> GitHub</a>
+    <!-- ================= CERTIFICATIONS & ACHIEVEMENTS ================= -->
+    <section class="section section-alt" id="achievements" aria-labelledby="achievements-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Recognition</p>
+          <h2 id="achievements-title">Certifications &amp; achievements</h2>
+        </header>
+
+        <article class="panel patent reveal">
+          <p class="tag">Published patent application · Intellectual Property India</p>
+          <h3>Revealing the Past: Translating Ancient Language Inscription into the Present Context</h3>
+          <p>Applies machine learning to process, decipher and translate historical language inscriptions into contemporary language.</p>
+          <p class="muted">Application No. 202341079838</p>
+        </article>
+
+        <div class="grid grid-2">
+          <div class="panel reveal">
+            <h3>Certifications</h3>
+            <ul class="list">
+              <li>VMware vSphere certification</li>
+              <li>ITIL Foundation</li>
+              <li>Commvault Professional Level 1</li>
+              <li>AWS Cloud Support Associate Professional Certificate</li>
+            </ul>
+          </div>
+          <div class="panel reveal">
+            <h3>Achievements</h3>
+            <ul class="list">
+              <li>Third Prize, Yuvamanthan Hackathon</li>
+              <li>Best Volunteer Award</li>
+            </ul>
+          </div>
         </div>
+      </div>
     </section>
 
-    <footer>
-        <p>© 2026 Vignesh R • Hosted on GitHub Pages</p>
-    </footer>
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact panel reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let's work together</h2>
+          <p>I am looking for Summer 2027 Data Science and Machine Learning internships in France and Europe. Email is the quickest way to reach me.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="mailto:vigneshr10142003@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email me</a>
+            <button class="btn btn-ghost" type="button" data-copy="vigneshr10142003@gmail.com">Copy email address</button>
+            <a class="btn btn-ghost" href="assets/Vignesh_Ramkumar_CV.pdf" download data-cv><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download CV</a>
+          </div>
+          <p class="email-text">vigneshr10142003@gmail.com</p>
+          <div class="socials">
+            <a href="https://github.com/vignesh14102003" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub<svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a href="https://linkedin.com/in/vigneshr-r" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn<svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© <span id="year">2026</span> Vignesh Ramkumar · Hosted on GitHub Pages</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
